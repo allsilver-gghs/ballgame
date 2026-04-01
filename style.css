@@ -1,0 +1,74 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #fdf5e6; /* 부드러운 크림색 */
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    text-align: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 400px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #5d4037;
+}
+
+#game-board {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background-color: #fff9f0;
+    border: 2px dashed #d7ccc8;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: crosshair;
+}
+
+#target {
+    position: absolute;
+    font-size: 50px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.1s;
+    user-select: none;
+}
+
+#target:active {
+    transform: scale(0.8);
+}
+
+.hidden {
+    display: none !important;
+}
+
+#start-btn {
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    background-color: #8d6e63;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#start-btn:hover {
+    background-color: #6d4c41;
+}
